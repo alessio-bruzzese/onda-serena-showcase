@@ -2,7 +2,7 @@
 
 Site web et outil de gestion pour une conciergerie de locations saisonnières sur la Côte Bleue.
 
-**Site en ligne : [onda-serena.vercel.app](https://onda-serena.vercel.app)**
+**Site en ligne : [onda-serena.com](https://onda-serena.com)**
 
 ![Page d'accueil](docs/accueil.png)
 
