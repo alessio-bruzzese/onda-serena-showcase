@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   title: "ONDA SERENA — Conciergerie de confiance sur la Côte Bleue",
   description:
     "Votre tranquillité, notre mission. Conciergerie premium pour propriétaires de locations saisonnières sur la Côte Bleue. Gestion complète, décoration et services voyageurs.",
-  metadataBase: new URL("https://ondaserena.com"),
+  metadataBase: new URL("https://onda-serena.com"),
   icons: {
     icon: '/icon.png',
     apple: '/icon.png',
